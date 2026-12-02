@@ -1,0 +1,11 @@
+Query,Seed,Best_Cost,Best_Join_Tree_Str,Table_Order
+tpch_q3_complex,1,9390747.729708761,"join_tables(join_tables(customer, orders), join_tables(join_tables(supplier, join_tables(nation, region)), lineitem))","customer,orders,supplier,nation,region,lineitem"
+tpch_q3_complex,2,9390867.78403332,"join_tables(join_tables(supplier, join_tables(nation, region)), join_tables(join_tables(orders, customer), lineitem))","supplier,nation,region,orders,customer,lineitem"
+tpch_q3_complex,3,9390747.729708761,"join_tables(join_tables(orders, customer), join_tables(join_tables(join_tables(region, nation), supplier), lineitem))","orders,customer,region,nation,supplier,lineitem"
+tpch_q3_complex,4,9390747.729708761,"join_tables(join_tables(orders, customer), join_tables(join_tables(supplier, join_tables(nation, region)), lineitem))","orders,customer,supplier,nation,region,lineitem"
+tpch_q3_complex,5,9390747.729708761,"join_tables(join_tables(join_tables(supplier, join_tables(region, nation)), lineitem), join_tables(customer, orders))","supplier,region,nation,lineitem,customer,orders"
+tpch_q3_complex,6,9390867.78403332,"join_tables(join_tables(join_tables(customer, orders), lineitem), join_tables(join_tables(nation, region), supplier))","customer,orders,lineitem,nation,region,supplier"
+tpch_q3_complex,7,9390867.78403332,"join_tables(join_tables(join_tables(region, nation), supplier), join_tables(lineitem, join_tables(orders, customer)))","region,nation,supplier,lineitem,orders,customer"
+tpch_q3_complex,8,9390747.729708761,"join_tables(join_tables(lineitem, join_tables(join_tables(region, nation), supplier)), join_tables(customer, orders))","lineitem,region,nation,supplier,customer,orders"
+tpch_q3_complex,9,9390747.729708761,"join_tables(join_tables(lineitem, join_tables(join_tables(nation, region), supplier)), join_tables(orders, customer))","lineitem,nation,region,supplier,orders,customer"
+tpch_q3_complex,10,9390867.78403332,"join_tables(join_tables(join_tables(nation, region), supplier), join_tables(lineitem, join_tables(customer, orders)))","nation,region,supplier,lineitem,customer,orders"

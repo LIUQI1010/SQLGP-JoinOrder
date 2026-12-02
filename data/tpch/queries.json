@@ -1,0 +1,33 @@
+{
+  "tpch_q1_simple": [
+    "customer",
+    "orders",
+    "lineitem",
+    "nation"
+  ],
+  "tpch_q2_supply": [
+    "supplier",
+    "partsupp",
+    "part",
+    "lineitem",
+    "nation"
+  ],
+  "tpch_q3_complex": [
+    "customer",
+    "orders",
+    "lineitem",
+    "supplier",
+    "nation",
+    "region"
+  ],
+  "tpch_q4_full": [
+    "customer",
+    "orders",
+    "lineitem",
+    "part",
+    "supplier",
+    "partsupp",
+    "nation",
+    "region"
+  ]
+}

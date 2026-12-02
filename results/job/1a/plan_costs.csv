@@ -1,0 +1,15 @@
+JOIN_Order,JOIN_Tree_String,Calculated_Cost,PG_Run1_ms,PG_Run2_ms,PG_Run3_ms,PG_Run4_ms,PG_Avg_ms,Result_Count
+GP_Optimal,"join_tables(join_tables(join_tables(info_type, join_tables(movie_info_idx, title)), movie_companies), company_type)",6681433.381432059,1525.607,1549.562,1442.59,1429.461,1475.444,4073078
+Alternative_Optimal,"join_tables(company_type, join_tables(join_tables(join_tables(title, movie_info_idx), info_type), movie_companies))",6681433.381432059,1441.738,1548.143,1586.28,1644.497,1540.432,4073078
+Optimal_Plan,"join_tables(join_tables(join_tables(title, join_tables(info_type, movie_info_idx)), movie_companies), company_type)",6681433.382132059,1428.595,1449.043,1429.241,1421.354,1444.166,4073078
+Random_Plan_7,"join_tables(company_type, join_tables(movie_companies, join_tables(title, join_tables(info_type, movie_info_idx))))",6681433.382132059,1432.417,1422.684,1453.571,1427.289,1432.913,4073078
+PG_Plan,"join_tables(join_tables(join_tables(movie_companies, join_tables(title, movie_info_idx)), company_type), info_type)",6682316.411649925,1645.736,1633.203,1637.767,1635.439,1647.626,4073078
+Intermediate_Plan_2,"join_tables(join_tables(join_tables(join_tables(title, movie_info_idx), movie_companies), company_type), info_type)",6682316.411649925,1659.171,1694.614,1712.444,1896.412,1767.661,4073078
+Random_Plan_8,"join_tables(info_type, join_tables(join_tables(join_tables(movie_info_idx, title), movie_companies), company_type))",6682316.411649925,1813.415,1699.103,1705.398,1703.808,1836.169,4073078
+Intermediate_Plan_1,"join_tables(company_type, join_tables(info_type, join_tables(join_tables(title, movie_info_idx), movie_companies)))",6682316.4117499245,1787.305,1812.752,1864.6,1690.065,1767.518,4073078
+Intermediate_Plan_3,"join_tables(company_type, join_tables(join_tables(movie_companies, title), join_tables(movie_info_idx, info_type)))",6706015.262692962,1826.233,1758.716,1753.313,1958.331,1829.021,4073078
+Slower_Plan_1,"join_tables(join_tables(movie_companies, company_type), join_tables(join_tables(title, movie_info_idx), info_type))",6705725.480657014,1452.794,1415.811,1407.846,1415.075,1430.42,4073078
+Random_Plan_2,"join_tables(join_tables(title, join_tables(info_type, movie_info_idx)), join_tables(company_type, movie_companies))",6705725.481357015,1585.65,1522.662,1398.401,1406.079,1463.256,4073078
+Random_Plan_5,"join_tables(join_tables(movie_companies, company_type), join_tables(join_tables(info_type, movie_info_idx), title))",6705725.481357015,1357.456,1370.273,1367.375,1364.899,1365.2,4073078
+Slower_Plan_2,"join_tables(join_tables(join_tables(movie_info_idx, join_tables(title, movie_companies)), company_type), info_type)",6706898.2939108275,1910.803,1963.901,2169.708,2266.525,2092.043,4073078
+Random_Plan_1,"join_tables(info_type, join_tables(company_type, join_tables(join_tables(title, movie_companies), movie_info_idx)))",6706898.2939108275,1987.242,1988.098,2000.163,1936.62,1979.313,4073078

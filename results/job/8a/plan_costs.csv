@@ -1,0 +1,3 @@
+JOIN_Order,JOIN_Tree_String,Calculated_Cost,PG_Run1_ms,PG_Run2_ms,PG_Run3_ms,PG_Run4_ms,PG_Avg_ms,Result_Count
+gp,"join_tables(join_tables(join_tables(cast_info, join_tables(name, aka_name)), join_tables(join_tables(title, movie_companies), company_name)), role_type)",47675354.1280745,,,,,,
+pg,"join_tables(join_tables(join_tables(join_tables(join_tables(join_tables(aka_name,name),cast_info),title),join_tables(movie_companies,company_name)),role_type))",47778934,,,,,,

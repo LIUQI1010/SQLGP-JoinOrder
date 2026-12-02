@@ -1,0 +1,10 @@
+JOIN_Order,JOIN_Tree_String,Calculated_Cost,PG_Run1_ms,PG_Run2_ms,PG_Run3_ms,PG_Run4_ms,PG_Avg_ms,Result_Count
+pg,"join_tables(join_tables(join_tables(join_tables(join_tables(join_tables(movie_companies,title),movie_keyword),keyword),movie_link),link_type),join_tables(company_name,company_type))",10402302.81,,,,,,0
+,"join_tables(join_tables(join_tables(join_tables(join_tables(join_tables(movie_companies, join_tables(company_name, company_type)), title), movie_keyword), keyword), movie_link), link_type)",10162521.936011605,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,2

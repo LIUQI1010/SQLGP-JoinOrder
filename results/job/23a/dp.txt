@@ -1,0 +1,5 @@
+DP Best Plan
+========================================
+Plan: (comp_cast_type ⋈ (complete_cast ⋈ (company_type ⋈ (kind_type ⋈ (info_type ⋈ (movie_info ⋈ (company_name ⋈ (keyword ⋈ (movie_keyword ⋈ (movie_companies ⋈ title))))))))))
+Rows: 9.273971521405786e-14
+Cost: 25261836.365948662

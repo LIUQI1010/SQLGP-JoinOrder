@@ -1,0 +1,11 @@
+s_table,t_table,left_rows,right_rows,selectivity
+customer,orders,150000,1500000,6.67e-06
+orders,lineitem,1500000,6001215,6.67e-07
+part,lineitem,200000,6001215,5e-06
+supplier,lineitem,10000,6001215,0.0001
+part,partsupp,200000,800000,0.25
+supplier,partsupp,10000,800000,0.1
+partsupp,lineitem,800000,6001215,0.00125
+customer,nation,150000,25,0.04
+supplier,nation,10000,25,0.04
+nation,region,25,5,0.2

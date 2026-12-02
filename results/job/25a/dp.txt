@@ -1,0 +1,5 @@
+DP Best Plan
+========================================
+Plan: (title ⋈ (keyword ⋈ (movie_keyword ⋈ (name ⋈ (cast_info ⋈ (movie_info ⋈ (info_type ⋈ movie_info_idx)))))))
+Rows: 3.618784400311656e-24
+Cost: 60829487.23536401

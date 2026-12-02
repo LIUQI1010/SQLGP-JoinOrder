@@ -1,0 +1,5 @@
+DP Best Plan
+========================================
+Plan: (link_type ⋈ (info_type ⋈ (aka_name ⋈ (person_info ⋈ (name ⋈ (cast_info ⋈ (movie_link ⋈ title)))))))
+Rows: 7.383639932403708e-09
+Cost: 43007388.006987676

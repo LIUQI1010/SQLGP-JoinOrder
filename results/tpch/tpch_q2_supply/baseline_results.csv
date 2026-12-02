@@ -1,0 +1,11 @@
+Query,Seed,Best_Cost,Best_Join_Tree_Str,Table_Order
+tpch_q2_supply,1,28902714.240440223,"join_tables(join_tables(join_tables(supplier, partsupp), join_tables(lineitem, part)), nation)","supplier,partsupp,lineitem,part,nation"
+tpch_q2_supply,2,28902714.240440223,"join_tables(join_tables(join_tables(supplier, partsupp), join_tables(lineitem, part)), nation)","supplier,partsupp,lineitem,part,nation"
+tpch_q2_supply,3,28902714.240440223,"join_tables(join_tables(join_tables(supplier, partsupp), join_tables(lineitem, part)), nation)","supplier,partsupp,lineitem,part,nation"
+tpch_q2_supply,4,28902714.240440223,"join_tables(join_tables(join_tables(supplier, partsupp), join_tables(lineitem, part)), nation)","supplier,partsupp,lineitem,part,nation"
+tpch_q2_supply,5,28902714.240440223,"join_tables(join_tables(join_tables(supplier, partsupp), join_tables(lineitem, part)), nation)","supplier,partsupp,lineitem,part,nation"
+tpch_q2_supply,6,28902714.240440223,"join_tables(join_tables(join_tables(supplier, partsupp), join_tables(lineitem, part)), nation)","supplier,partsupp,lineitem,part,nation"
+tpch_q2_supply,7,28902714.240440223,"join_tables(join_tables(join_tables(supplier, partsupp), join_tables(lineitem, part)), nation)","supplier,partsupp,lineitem,part,nation"
+tpch_q2_supply,8,28902714.240440223,"join_tables(join_tables(join_tables(supplier, partsupp), join_tables(lineitem, part)), nation)","supplier,partsupp,lineitem,part,nation"
+tpch_q2_supply,9,28902714.240440223,"join_tables(join_tables(join_tables(supplier, partsupp), join_tables(lineitem, part)), nation)","supplier,partsupp,lineitem,part,nation"
+tpch_q2_supply,10,28902714.240440223,"join_tables(join_tables(join_tables(supplier, partsupp), join_tables(lineitem, part)), nation)","supplier,partsupp,lineitem,part,nation"

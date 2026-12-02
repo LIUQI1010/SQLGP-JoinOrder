@@ -1,0 +1,11 @@
+Query,Seed,Best_Cost,Best_Join_Tree_Str,Table_Order
+tpch_q1_simple,1,9321085.807764485,"join_tables(lineitem, join_tables(orders, join_tables(customer, nation)))","lineitem,orders,customer,nation"
+tpch_q1_simple,2,9321085.807764485,"join_tables(join_tables(join_tables(nation, customer), orders), lineitem)","nation,customer,orders,lineitem"
+tpch_q1_simple,3,9321085.807764485,"join_tables(join_tables(join_tables(customer, nation), orders), lineitem)","customer,nation,orders,lineitem"
+tpch_q1_simple,4,9321085.807764485,"join_tables(join_tables(join_tables(customer, nation), orders), lineitem)","customer,nation,orders,lineitem"
+tpch_q1_simple,5,9321085.807764485,"join_tables(lineitem, join_tables(orders, join_tables(nation, customer)))","lineitem,orders,nation,customer"
+tpch_q1_simple,6,9321085.807764485,"join_tables(lineitem, join_tables(orders, join_tables(nation, customer)))","lineitem,orders,nation,customer"
+tpch_q1_simple,7,9321085.807764485,"join_tables(join_tables(orders, join_tables(customer, nation)), lineitem)","orders,customer,nation,lineitem"
+tpch_q1_simple,8,9321085.807764485,"join_tables(join_tables(join_tables(customer, nation), orders), lineitem)","customer,nation,orders,lineitem"
+tpch_q1_simple,9,9321085.807764485,"join_tables(join_tables(orders, join_tables(nation, customer)), lineitem)","orders,nation,customer,lineitem"
+tpch_q1_simple,10,9321085.807764485,"join_tables(join_tables(join_tables(customer, nation), orders), lineitem)","customer,nation,orders,lineitem"

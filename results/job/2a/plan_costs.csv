@@ -1,0 +1,8 @@
+JOIN_Order,JOIN_Tree_String,Calculated_Cost,PG_Run1_ms,PG_Run2_ms,PG_Run3_ms,PG_Run4_ms,PG_Avg_ms,Result_Count
+gp,"join_tables(join_tables(join_tables(title, movie_companies), company_name), join_tables(movie_keyword, keyword))",75983216.055454,3193.393,2592.477,2308.294,1950.373,2511.13,34863638
+,"join_tables(join_tables(company_name, join_tables(movie_companies, title)), join_tables(movie_keyword, keyword))",75983216.055454,2881.558,2530.599,2666.012,1912.574,2497.69,34863638
+,"join_tables(join_tables(keyword, movie_keyword), join_tables(join_tables(company_name, movie_companies), title))",76132645.847816,2770.349,2390.652,2583.886,1835.876,2392.69,34863638
+,"join_tables(join_tables(join_tables(movie_companies, company_name), title), join_tables(movie_keyword, keyword))",76132645.847816,2736.450,2364.928,2527.914,1777.822,2351.78,34863638
+pg,"join_tables(join_tables(join_tables(join_tables(company_name, movie_companies), title), movie_keyword), keyword)",76899432.195135,3239.285,2910.265,2766.941,2298.654,2803.79,34863638
+,"join_tables(join_tables(join_tables(movie_keyword, keyword), title), join_tables(movie_companies, company_name))",85982358.828677,2763.749,2473.159,2484.810,1898.629,2405.09,34863638
+,"join_tables(join_tables(join_tables(keyword, movie_keyword), join_tables(movie_companies, title)), company_name)",86191282.734488,3307.171,2995.036,2926.662,2218.216,2861.77,34863638
